@@ -635,12 +635,18 @@ section {
 
 .training-item {
   display: flex;
+  align-items: flex-start;
   gap: 2rem;
   background: rgba(255, 255, 255, 0.05);
   border-radius: 20px;
   padding: 2rem;
   border: 1px solid rgba(255, 255, 255, 0.1);
   transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.training-details {
+  flex: 1 1 0;
+  min-width: 0;
 }
 
 .light-mode .training-item {
@@ -714,6 +720,7 @@ section {
   margin-bottom: 0.5rem;
   padding-left: 1.5rem;
   position: relative;
+  overflow-wrap: anywhere;
   transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -748,6 +755,10 @@ section {
   .education-icon,
   .training-icon {
     margin: 0 auto;
+  }
+
+  .training-details {
+    width: 100%;
   }
 
   .training-points li {
